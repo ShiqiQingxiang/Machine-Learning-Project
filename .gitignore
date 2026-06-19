@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Jupyter and local runtime state
+.ipynb_checkpoints/
+.ipython/
+.jupyter/
+.jupyter_data/
+.jupyter_runtime/
+.mplconfig/
+.joblib_tmp/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Extracted and generated data
+data/raw/MachineLearningCVE/
+data/processed/
+
+# Notebook-generated artefacts
+notebooks/generated_artifacts/
+**/generated_artifacts/
+
+# Local predictions and temporary output
+predictions.csv
+*.tmp
+*.log
+
+# Coursework report and local packaging files
+report/
+SUBMISSION_CHECKLIST.md

@@ -1,0 +1,7 @@
+model,attack_label,support,recall
+logistic_regression,PortScan,158930,0.012558988233813628
+logistic_regression,DDoS,128027,0.9995001054465074
+logistic_regression,Bot,1966,0.001525940996948118
+random_forest,PortScan,158930,0.0009563958975649657
+random_forest,DDoS,128027,0.2221406422082842
+random_forest,Bot,1966,0.0

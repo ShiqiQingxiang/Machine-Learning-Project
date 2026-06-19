@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the project and CIC-IDS2017."
+title: "CIC-IDS2017 Binary Intrusion Detection"
+type: software
+authors:
+  - family-names: "Shiqi"
+    given-names: "Qingxiang"
+date-released: 2026-06-19
+references:
+  - type: conference-paper
+    title: "Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization"
+    authors:
+      - family-names: "Sharafaldin"
+        given-names: "Iman"
+      - family-names: "Habibi Lashkari"
+        given-names: "Arash"
+      - family-names: "Ghorbani"
+        given-names: "Ali A."
+    year: 2018
+    doi: "10.5220/0006639801080116"
